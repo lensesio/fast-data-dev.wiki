@@ -21,6 +21,8 @@ just run:
 
 That's it. Visit <http://localhost:3030> to get into the fast-data-dev environment
 
+<img src="https://storage.googleapis.com/wch/fast-data-dev-ports.png" alt="fast-data-dev web UI screenshot" type="image/png" width="350">
+
 Your Broker is at <localhost:9092>, your Kafka REST Proxy at
 <localhost:8082>, your Schema Registry at <localhost:8081>, your Connect
 Distributed at <localhost:8083>, your ZooKeeper at <localhost:2181>.
